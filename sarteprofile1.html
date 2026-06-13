@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sheralyn | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #1a324b; color: #333; padding-bottom: 50px; }
+        
+        nav { display: flex; align-items: center; justify-content: space-between; padding: 15px 30px; background: #0a1d33; position: sticky; top: 0; box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 100; }
+        .nav-branding { display: flex; align-items: center; gap: 10px; }
+        .pinterest-logo { width: 32px; height: 32px; object-fit: contain; }
+        .mini-profile { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 1.5px solid #1a324b; }
+        .nav-links { display: flex; gap: 15px; }
+        .nav-links a { text-decoration: none; color: #a0b2c6; font-weight: 600; padding: 10px 18px; border-radius: 20px; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { background-color: #e60023; color: white; }
+
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        .profile-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 30px; }
+        .card { background: white; border-radius: 24px; padding: 30px; box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+        .profile-img-container { text-align: center; }
+        .profile-img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 4px solid #1a324b; margin-bottom: 20px; }
+        
+        h1 { font-size: 26px; color: #111; margin-bottom: 5px; }
+        .subtitle { color: #e60023; font-weight: 600; margin-bottom: 20px; }
+        .welcome-msg { background: #f4f7f9; border-left: 4px solid #e60023; padding: 15px; border-radius: 8px; font-style: italic; margin-bottom: 25px; }
+        h2 { font-size: 20px; margin-bottom: 15px; color: #111; border-bottom: 2px solid #1a324b; padding-bottom: 5px; }
+        
+        .info-list { list-style: none; }
+        .info-list li { margin-bottom: 12px; font-size: 15px; }
+        .info-list strong { color: #555; }
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .tag { background: #1a324b; padding: 6px 14px; border-radius: 15px; font-size: 13px; font-weight: 500; color: white; }
+
+        @media (max-width: 768px) {
+            nav { flex-direction: column; gap: 15px; text-align: center; }
+            .profile-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-branding">
+            <img src="pinterest1.jpeg" alt="Pinterest Logo" class="pinterest-logo" onerror="this.src='https://wikimedia.org'">
+            <img src="profile1.jpg" alt="Mini Profile Photo" class="mini-profile" onerror="this.src='https://unsplash.com'">
+        </div>
+        <div class="nav-links">
+            <a href="sarteprofile1.html">About Me</a>
+            <a href="sarteeducation1.html">Education</a>
+            <a href="sartepromotion1.html">BSOA Promotion</a>
+            <a href="sartegallery1.html">Gallery</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="profile-grid">
+            <div class="card profile-img-container">
+                <img src="profile1.jpg" alt="Sheralyn Sarte" class="profile-img" onerror="this.src='https://unsplash.com'">
+                <h1>Sheraly S. Sarte</h1>
+                <p class="subtitle">BSOA Student</p>
+                <div style="text-align: left; margin-top: 25px;">
+                    <h2>Background</h2>
+                    <ul class="info-list">
+                        <li><strong>Sex:</strong> Female</li>
+                        <li><strong>Age:</strong> 20 years old</li>
+                        <li><strong>Address:</strong> Brgy. Igparas Sibalom, Antiques</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="card">
+                <div class="welcome-msg">"Hi, welcome to my page. Want to know anything about me?"</div>
+                <h2>Short Introduction</h2>
+                <p style="line-height: 1.6; margin-bottom: 25px; color: #4a4a4a;">H! I am Sheralyn and I'm your future kaUpinA who dreamed of becoming successful CEO. </p>
+                <h2>Hobbies & Interests</h2>
+                <div class="tags" style="margin-bottom: 25px;">
+                    <span class="tag">🎧 Listening to Music</span>
+                    <span class="tag">📝 Reading Books</span>
+                    <span class="tag">Dancing</span>
+                    <span class="tag">🎬 Watching Movies</spa>
+                </div>
+                <h2>Skills & Talents</h2>
+                <div class="tags">
+                    <span class="tag">Dancing</span>
+                    <span class="tag">Volleyball</span>
+                    <span class="tag">Drama</span>

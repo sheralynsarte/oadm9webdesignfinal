@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ace Yao | Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f7f4ef; color: #333; padding-bottom: 50px; }
+        
+        /* Pinterest Style Navbar */
+        nav { display: flex; justify-content: center; gap: 15px; padding: 20px; background: #fff; position: sticky; top: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.05); z-index: 100; }
+        nav a { text-decoration: none; color: #767676; font-weight: 600; padding: 10px 18px; border-radius: 20px; transition: 0.3s; }
+        nav a:hover, nav a.active { background-color: #e60023; color: white; }
+
+        /* Main Container */
+        .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+        
+        /* Profile Grid Layout */
+        .profile-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 30px; }
+        
+        /* Pinterest Card Styling */
+        .card { background: white; border-radius: 24px; padding: 30px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+        
+        .profile-img-container { text-align: center; }
+        .profile-img { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; border: 4px solid #f0ebe1; margin-bottom: 20px; }
+        
+        h1 { font-size: 26px; color: #111; margin-bottom: 5px; }
+        .subtitle { color: #e60023; font-weight: 600; margin-bottom: 20px; }
+        .welcome-msg { background: #fdfaf6; border-left: 4px solid #e60023; padding: 15px; border-radius: 8px; font-style: italic; margin-bottom: 25px; }
+        
+        h2 { font-size: 20px; margin-bottom: 15px; color: #111; border-bottom: 2px solid #f0ebe1; padding-bottom: 5px; }
+        
+        .info-list { list-style: none; }
+        .info-list li { margin-bottom: 12px; font-size: 15px; }
+        .info-list strong { color: #555; }
+        
+        /* Tag pills popular on Pinterest */
+        .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+        .tag { background: #f0ebe1; padding: 6px 14px; border-radius: 15px; font-size: 13px; font-weight: 500; color: #4a4a4a; }
+
+        @media (max-width: 768px) {
+            .profile-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="yaoprofile1.html" class="active">About Me</a>
+        <a href="yaoeducation1.html">Education</a>
+        <a href="yaopromotion1.html">BSOA Promotion</a>
+        <a href="yaogallery1.html">Gallery</a>
+    </nav>
+
+    <div class="container">
+        <div class="profile-grid">
+            
+            <!-- Left Panel -->
+            <div class="card profile-img-container">
+                <!-- Replace URL below with your hosted photo link -->
+                <img src="yaoprofile1.jpg" alt="Ace Nhaval Caspillo Yao" class="profile-img">
+                <h1>Ace Nhaval Yao</h1>
+                <p class="subtitle">BSOA Student</p>
+                
+                <div style="text-align: left; margin-top: 25px;">
+                    <h2>Background</h2>
+                    <ul class="info-list">
+                        <li><strong>Sex:</strong> Male</li>
+                        <li><strong>Age:</strong> 19 years old</li>
+                        <li><strong>Address:</strong> Brgy. Gov. Evelio B. Javier, Antique</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Right Panel -->
+            <div class="card">
+                <div class="welcome-msg">
+                    "Hi, welcome to my page. Want to know anything about me?"
+                </div>
+                
+                <h2>Short Introduction</h2>
+                <p style="line-height: 1.6; margin-bottom: 25px; color: #4a4a4a;">
+                    Hello, meet me. I am Ace and I'm just a typical teenager boy who dreamed of becoming successful in life.
+                </p>
+
+                <h2>Hobbies & Interests</h2>
+                <div class="tags" style="margin-bottom: 25px;">
+                    <span class="tag">🎧 Listening to Music</span>
+                    <span class="tag">📝 Writing Poems</span>
+                    <span class="tag">🎤 Singing</span>
+                    <span class="tag">🎬 Watching Movies</span>
+                    <span class="tag">🎮 Playing Mobile Games</span>
+                </div>
+
+                <h2>Skills & Talents</h2>
+                <div class="tags">
+                    <span class="tag">✨ Singing</span>
+                    <span class="tag">✍️ Poetic</span>
+                    <span class="tag">🌱 Adaptable</span>
+                    <span class="tag">🧠 Analytic</span>
+                    <span class="tag">🤝 Collaborative</span>
+                    <span class="tag">🔮 Intuitive</span>
+                    <span class="tag">❤️ Emotionally Intelligent</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

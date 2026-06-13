@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education & Contact | Camille Ruel</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #1a324b; color: #333; padding-bottom: 50px; }
+        
+        nav { display: flex; align-items: center; justify-content: space-between; padding: 15px 30px; background: #0a1d33; position: sticky; top: 0; box-shadow: 0 4px 15px rgba(0,0,0,0.2); z-index: 100; }
+        .nav-branding { display: flex; align-items: center; gap: 10px; }
+        .pinterest-logo { width: 32px; height: 32px; object-fit: contain; }
+        .mini-profile { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; border: 1.5px solid #1a324b; }
+        .nav-links { display: flex; gap: 15px; }
+        .nav-links a { text-decoration: none; color: #a0b2c6; font-weight: 600; padding: 10px 18px; border-radius: 20px; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { background-color: #e60023; color: white; }
+
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; }
+        .card { background: white; border-radius: 24px; padding: 30px; box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+        h2 { font-size: 22px; margin-bottom: 20px; color: #111; border-bottom: 2px solid #1a324b; padding-bottom: 8px; }
+        
+        .timeline-item { position: relative; padding-left: 25px; margin-bottom: 25px; border-left: 2px solid #e60023; }
+        .timeline-item::before { content: ''; position: absolute; left: -7px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #e60023; }
+        .timeline-item h3 { font-size: 16px; color: #e60023; margin-bottom: 4px; }
+        .timeline-item p { font-size: 14px; color: #555; font-weight: bold; }
+        .timeline-item span { font-size: 13px; color: #767676; }
+
+        .contact-group { margin-bottom: 20px; }
+        .contact-label { font-size: 12px; font-weight: 700; text-transform: uppercase; color: #767676; letter-spacing: 0.5px; margin-bottom: 4px; }
+        .contact-value { font-size: 16px; color: #111; font-weight: 500; }
+        .contact-value a { color: #111; text-decoration: none; transition: 0.2s; }
+        .contact-value a:hover { color: #e60023; }
+
+        .socials { display: flex; flex-direction: column; gap: 14px; margin-top: 15px; }
+        .social-link { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #111; font-size: 15px; font-weight: 500; transition: 0.2s; }
+        .social-link:hover { color: #e60023; }
+        .social-link img { width: 28px; height: 28px; object-fit: contain; }
+
+        @media (max-width: 768px) {
+            nav { flex-direction: column; gap: 15px; text-align: center; }
+            .container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-branding">
+            <img src="pinterest1.jpeg" alt="Pinterest Logo" class="pinterest-logo" onerror="this.src='https://wikimedia.org'">
+            <img src="cprofile1.jpg" alt="Mini Profile Photo" class="mini-profile" onerror="this.src='https://unsplash.com'">
+        </div>
+        <div class="nav-links">
+            <a href="ruelprofile1.html">About Me</a>
+            <a href="rueleducation1.html" class="active">Education</a>
+            <a href="ruelpromotion1.html">BSOA Promotion</a>
+            <a href="ruelgallery1.html">Gallery</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="card">
+            <h2>Educational Background</h2>
+            <div class="timeline-item">
+                <h3>Tertiary</h3>
+                <p>University of Antique - Main Campus</p>
+                <span>Sibalom, Antique</span>
+            </div>
+            <div class="timeline-item">
+                <h3>Secondary</h3>
+                <p>Cata-an National High School</p>
+                <span>Brgy. Cataan, San Joaquin, Iloill</span>
+                <p>Tiolas National High School</p>
+                <span>Tiolas, San Joaquin, Iloilo</span>
+                <p>San Joaquin School of Fisheries</p>
+                <span>Baybay, San Joaquin, Iloilo</span>
+            </div>
+            <div class="timeline-item">
+                <h3>Primary</h3>
+                <p>Dacdacanan Elementary School</p>
+                <span>Brgy. Dacdacanan, San Joaquin, Iloilo</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Contact Details</h2>
+            <div class="contact-group">
+                <div class="contact-label">Complete Name</div>
+                <div class="contact-value">Camille Semeniano Ruel</div>
+            </div>
+            <div class="contact-group">
+                <div class="contact-label">Email Address</div>
+                <div class="contact-value"><a href="mailto:csruel@antiquespride.edu.ph">csruel@antiquespride.edu.ph</a></div>
+            </div>
+            <div class="contact-group">
+                <div class="contact-label">Mobile Number</div>
+                <div class="contact-value">
+                <a href="09489550882">09489550882</a></div>
+                </div>
+</body>
+</html>
+                
+         

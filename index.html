@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinterest Login Clone</title>
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background: #f1f1f1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        /* CARD */
+        .login-container {
+            background: #fff;
+            width: 100%;
+            max-width: 420px;
+            padding: 30px 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            animation: fadeIn 0.6s ease;
+        }
+
+        /* TITLE */
+        .login-container h1 {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+            font-weight: 600;
+        }
+
+        /* GOOGLE BUTTON */
+        .google-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 12px;
+            border-radius: 30px;
+            border: 1px solid #ddd;
+            background: #fff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .google-btn:hover {
+            background: #f7f7f7;
+        }
+
+        /* OR */
+        .or {
+            text-align: center;
+            margin: 20px 0;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* INPUTS */
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: 30px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+
+        .input-group input:focus {
+            border-color: #e60023;
+            box-shadow: 0 0 0 3px rgba(230, 0, 35, 0.1);
+        }
+
+        /* PASSWORD ICON */
+        .password-wrapper {
+            position: relative;
+        }
+
+        .password-wrapper input {
+            padding-right: 40px;
+        }
+
+        .password-wrapper span {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* FORGOT */
+        .forgot {
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+⁸
+        .forgot a {
+            text-decoration: none;
+            color: #111;
+            font-weight: 500;
+        }
+
+        /* LOGIN BUTTON */
+        .login-btn {
+            width: 100%;
+            padding: 14px;
+            border-radius: 30px;
+            border: none;
+            background: red; 
+            color: white;
+            font-weight: 600;
+            cursor: pointer; 
+            transition: all 0.3s ease;
+        }
+
+        /* TEXT LINKS */
+        .text {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .text a {
+            color: #111;
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        .business {
+            margin-top: 10px;
+        }
+
+        /* FOOTER */
+        .footer {
+            margin-top: 20px;
+            font-size: 11px;
+            color: #777;
+            text-align: center;
+            line-height: 1.5;
+        }
+
+        .footer a {
+            color: #555;
+            text-decoration: underline;
+        }
+
+        /* ANIMATION */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 480px) {
+            .login-container {
+                padding: 25px 20px;
+                border-radius: 15px;
+            }
+
+            .login-container h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-container">
+        <h1>Log in to Pinterest</h1>
+
+        <button class="google-btn">
+            <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" width="18">
+            Continue with Google
+        </button>
+
+        <div class="or">OR</div>
+
+        <div class="input-group">
+            <input type="email" id="username" placeholder="Email or Username">
+        </div>
+
+        <div class="input-group password-wrapper">
+            <input type="password" id="password" placeholder="Password">
+            <span></span>
+        </div>
+
+        <div class="forgot">
+            <a href="#">Forgot your password?</a>
+        </div>
+
+        <button class="login-btn" onclick="login()">Log in</button>
+
+        <div class="text">
+            Facebook login is no longer available<br>
+            <a href="#">Update login method</a>
+        </div>
+
+        <div class="text">
+            No Account? <a href="#">Sign up</a>
+        </div>
+
+        <div class="text business">
+            Are you a business? <a href="#">Get started here!</a>
+        </div>
+
+        <div class="footer">
+            By continuing, you agree to Pinterest’s
+            <a href="#">Terms of Service</a> and acknowledge you've read our
+            <a href="#">Privacy Policy</a>.
+            <a href="#">Notice at collection.</a>
+        </div>
+    </div>
+
+    <script>
+        function login() {
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+
+            if (username === "sheralynsarte" && password === "sarte30") {
+                window.location.href = "sarteprofile1.html";
+            }
+            else if (username === "ruelcamille" && password === "ruel15") {
+                window.location.href = "ruelprofile1.html";
+            }
+            else if (username === "aceyao" && password === "yao15") {
+              window.location.href = "yaoprofile1.html";
+            }
+            else {
+                alert("Invalid username or password.");
+            }
+        }
+    </script>
+
+</body>
+
+</html>
